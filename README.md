@@ -1,0 +1,18 @@
+# scoop-rocinante
+
+The [Scoop](https://scoop.sh) bucket for [rocinante](https://github.com/sandbenders/rocinante), a creative coding language and framework.
+
+```
+scoop bucket add rocinante https://github.com/sandbenders/scoop-rocinante
+scoop install rocinante/roci
+```
+
+Then `roci examples` copies the examples to your home folder, and `roci run` runs a sketch.
+
+This is for 64-bit Windows. The other systems' downloads are on the
+[releases page](https://github.com/sandbenders/rocinante/releases).
+
+The manifest in `bucket/roci.json` is generated for each release by `tools/release/manifests.sh` in the main repository, so changes
+to it belong there.
+
+Licence: 0BSD.
