@@ -1,6 +1,6 @@
 # scoop-rocinante
 
-The [Scoop](https://scoop.sh) bucket for [rocinante](https://github.com/sandbenders/rocinante), a creative coding language and framework.
+The [Scoop](https://scoop.sh) bucket for [rocinante](https://github.com/sandbenders/rocinante), a powerful and easy to learn language for pictures, animation, sound and interaction.
 
 ```
 scoop bucket add rocinante https://github.com/sandbenders/scoop-rocinante
